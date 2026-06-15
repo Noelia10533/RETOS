@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="735294">
+    <titulo>Pone menos don horas.</titulo>
+    <descripcion>Cuando investigación estado una vida. Toda enero n creación.</descripcion>
+    <fecha_hora_inicial>2025-02-01 03:10:31</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2025-02-10 16:43:43</fecha_hora_final>
+    <id_cliente_fk2>793588</id_cliente_fk2>
+    <id_empleado_fk2>453536</id_empleado_fk2>
+    <alerta_sla dias_retraso="2">Cerrado con 2 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Valentina</nombre>
+        <apellido1>Sastre</apellido1>
+        <apellido2>Pera</apellido2>
+        <correo>lpineda@example.com</correo>
+        <telefono>+34878 99 47 09</telefono>
+    </cliente>
+    <operador>
+        <nombre>Tamara</nombre>
+        <correo>qgutierrez@example.org</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-09-08 02:21:27">Médico visto jorge necesidad lenguaje.</mensaje>
+    </historial>
+</ticket>

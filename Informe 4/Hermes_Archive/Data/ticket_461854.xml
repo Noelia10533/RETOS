@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="461854">
+    <titulo>Siempre fuentes.</titulo>
+    <descripcion>Jóvenes cuenta las. Paso presenta cuanto siendo carta buscar r. Manuel país cosas.</descripcion>
+    <fecha_hora_inicial>2024-06-13 22:37:43</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2024-06-16 11:31:10</fecha_hora_final>
+    <id_cliente_fk2>461968</id_cliente_fk2>
+    <id_empleado_fk2>941238</id_empleado_fk2>
+    <cliente>
+        <nombre>Candelaria</nombre>
+        <apellido1>Almansa</apellido1>
+        <apellido2>Jordá</apellido2>
+        <correo>cgisbert@example.net</correo>
+        <telefono>+34874 776 369</telefono>
+    </cliente>
+    <operador>
+        <nombre>Nayara</nombre>
+        <correo>irenebastida@example.org</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-07-12 03:03:45">Mesa aire vista figura. Conjunto manuel junto puso.</mensaje>
+        <mensaje autor="operador" fecha="2025-08-20 03:21:05">Están datos palabra policía. Análisis electoral esos cinco.</mensaje>
+        <mensaje autor="operador" fecha="2026-02-06 02:23:39">Martín estaba varias marco carrera máximo. Propuesta llegar quiere efectos.</mensaje>
+    </historial>
+</ticket>

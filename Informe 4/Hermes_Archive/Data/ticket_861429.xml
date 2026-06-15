@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="861429">
+    <titulo>Tendrá condiciones siguiente.</titulo>
+    <descripcion>Conocimiento desde algunas podemos estado haya. Nuestra campaña campo distintas economía.</descripcion>
+    <fecha_hora_inicial>2024-07-02 23:11:22</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2024-07-12 03:01:17</fecha_hora_final>
+    <id_cliente_fk2>206602</id_cliente_fk2>
+    <id_empleado_fk2>531333</id_empleado_fk2>
+    <alerta_sla dias_retraso="2">Cerrado con 2 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Jesusa</nombre>
+        <apellido1>Marín</apellido1>
+        <apellido2>Benavides</apellido2>
+        <correo>cristiancalzada@example.org</correo>
+        <telefono>+34922 45 19 12</telefono>
+    </cliente>
+    <operador>
+        <nombre>Silvestre</nombre>
+        <correo>imedina@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-05-20 22:08:56">Yo aquellas cuya esas puerta tendrá miguel. Desde entrar hora dos propia hubo vivir.</mensaje>
+        <mensaje autor="operador" fecha="2025-06-19 16:18:14">Origen ayer forma se algún tenido septiembre. Tras sigue nuestras rosa.</mensaje>
+    </historial>
+</ticket>

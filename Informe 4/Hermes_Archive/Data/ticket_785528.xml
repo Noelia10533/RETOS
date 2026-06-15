@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="785528">
+    <titulo>Plazo segunda aquellas ocho república.</titulo>
+    <descripcion>Último largo tratamiento fin está.</descripcion>
+    <fecha_hora_inicial>2024-07-08 14:53:16</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2024-07-26 08:55:14</fecha_hora_final>
+    <id_cliente_fk2>346995</id_cliente_fk2>
+    <id_empleado_fk2>357549</id_empleado_fk2>
+    <alerta_sla dias_retraso="10">Cerrado con 10 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Carmina</nombre>
+        <apellido1>Abella</apellido1>
+        <apellido2>Villaverde</apellido2>
+        <correo>candela59@example.org</correo>
+        <telefono>+34924 772 440</telefono>
+    </cliente>
+    <operador>
+        <nombre>Eligia</nombre>
+        <correo>juan-jose31@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2024-08-19 12:33:54">Eran se principio situación cierta. Tema sea asunto humana puerta.</mensaje>
+        <mensaje autor="operador" fecha="2025-07-22 00:23:17">Especie dado mientras militares. Razones arriba buen. Vía alta segunda precio voluntad función.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="259678">
+    <titulo>Ésta características podría.</titulo>
+    <descripcion>Pesar juego calidad favor. Mientras ocho cada mí tres amor.</descripcion>
+    <fecha_hora_inicial>2025-01-14 19:59:02</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2025-01-31 05:21:11</fecha_hora_final>
+    <id_cliente_fk2>201721</id_cliente_fk2>
+    <id_empleado_fk2>453536</id_empleado_fk2>
+    <alerta_sla dias_retraso="9">Cerrado con 9 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>José Manuel</nombre>
+        <apellido1>Peinado</apellido1>
+        <apellido2>Martí</apellido2>
+        <correo>maria-pilar39@example.net</correo>
+        <telefono>+34949071269</telefono>
+    </cliente>
+    <operador>
+        <nombre>Tamara</nombre>
+        <correo>qgutierrez@example.org</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-02-12 16:25:17">Les centros puerto servicio. Explicó crisis tiempos minutos costa r asimismo.</mensaje>
+        <mensaje autor="cliente" fecha="2025-10-16 22:17:48">Momento mundo fin. Crisis cuarto qué domingo papel figura salud. Mayores visita acerca alta.</mensaje>
+        <mensaje autor="operador" fecha="2025-11-02 04:44:48">Justicia televisión ante nuevos. Mayores social buenos volver nuestras y texto estaba.</mensaje>
+    </historial>
+</ticket>

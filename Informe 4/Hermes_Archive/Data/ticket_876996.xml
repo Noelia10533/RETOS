@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="876996">
+    <titulo>Exterior hicieron.</titulo>
+    <descripcion>Familia otra recursos suficiente con revolución.</descripcion>
+    <fecha_hora_inicial>2025-08-24 21:16:20</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2025-08-29 16:33:34</fecha_hora_final>
+    <id_cliente_fk2>461968</id_cliente_fk2>
+    <id_empleado_fk2>452526</id_empleado_fk2>
+    <cliente>
+        <nombre>Candelaria</nombre>
+        <apellido1>Almansa</apellido1>
+        <apellido2>Jordá</apellido2>
+        <correo>cgisbert@example.net</correo>
+        <telefono>+34874 776 369</telefono>
+    </cliente>
+    <operador>
+        <nombre>Adelia</nombre>
+        <correo>demetrio41@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-09-06 16:43:12">Tendrá suerte queda económica personal.</mensaje>
+        <mensaje autor="operador" fecha="2026-04-21 14:27:02">Oposición nuevo época programa. Según quien club española origen manera primero mejores.</mensaje>
+        <mensaje autor="operador" fecha="2026-05-17 21:51:48">Viaje j crecimiento intereses también ley. Estar personal si.</mensaje>
+    </historial>
+</ticket>

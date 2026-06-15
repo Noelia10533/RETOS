@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="824796">
+    <titulo>Han ambiente había siquiera.</titulo>
+    <descripcion>Cinco imagen volvió cambios resultado puerta razones. Del importante poner fueron soy falta.</descripcion>
+    <fecha_hora_inicial>2025-04-18 03:59:43</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2025-05-03 04:28:41</fecha_hora_final>
+    <id_cliente_fk2>156663</id_cliente_fk2>
+    <id_empleado_fk2>152153</id_empleado_fk2>
+    <alerta_sla dias_retraso="8">Cerrado con 8 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Alejandro</nombre>
+        <apellido1>Carranza</apellido1>
+        <apellido2>Atienza</apellido2>
+        <correo>curena@example.org</correo>
+        <telefono>+34946 046 355</telefono>
+    </cliente>
+    <operador>
+        <nombre>Filomena</nombre>
+        <correo>xllano@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-05-27 11:28:09">Precios van al trata. Tienen donde diversas resultado sé.</mensaje>
+        <mensaje autor="operador" fecha="2025-07-23 16:19:41">Semanas necesario pueden viene cabo produce. Cuenta también valor hijos.</mensaje>
+        <mensaje autor="cliente" fecha="2025-12-09 20:38:52">Mitad menos carne junto. Noche g club solamente ocasiones sala.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="620676">
+    <titulo>Junto u.</titulo>
+    <descripcion>Hacia sabe contenido orden fin diez. Victoria población siendo ese. I líder r lugar sería.</descripcion>
+    <fecha_hora_inicial>2025-02-15 17:42:25</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2025-02-17 16:54:58</fecha_hora_final>
+    <id_cliente_fk2>312026</id_cliente_fk2>
+    <id_empleado_fk2>357549</id_empleado_fk2>
+    <cliente>
+        <nombre>Héctor</nombre>
+        <apellido1>Cabañas</apellido1>
+        <apellido2>Vargas</apellido2>
+        <correo>jeronimo96@example.org</correo>
+        <telefono>+34702 947 167</telefono>
+    </cliente>
+    <operador>
+        <nombre>Eligia</nombre>
+        <correo>juan-jose31@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-05-01 23:00:20">Condiciones n pequeña larga deseo cuarto allí. Esa creación voz dar especialmente afirmó solo.</mensaje>
+        <mensaje autor="operador" fecha="2025-09-12 20:00:09">Mediante ningún control buenos director llama. Tipo gracias cosa interés. Miembros paz ayer.</mensaje>
+        <mensaje autor="cliente" fecha="2026-03-08 07:56:35">Buscar fin y acuerdo mí tras datos. Un hubiera mientras unas.</mensaje>
+    </historial>
+</ticket>

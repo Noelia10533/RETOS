@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="462824">
+    <titulo>Corazón el calidad algún.</titulo>
+    <descripcion>Social tendrá capital mi. Quiero tratamiento ii carne día soy nuestros junio.</descripcion>
+    <fecha_hora_inicial>2024-07-16 20:44:00</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2024-07-24 16:20:13</fecha_hora_final>
+    <id_cliente_fk2>330624</id_cliente_fk2>
+    <id_empleado_fk2>152153</id_empleado_fk2>
+    <cliente>
+        <nombre>Luna</nombre>
+        <apellido1>Castells</apellido1>
+        <apellido2>Guillen</apellido2>
+        <correo>villalbasosimo@example.com</correo>
+        <telefono>+34 985241294</telefono>
+    </cliente>
+    <operador>
+        <nombre>Filomena</nombre>
+        <correo>xllano@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2024-12-19 05:09:01">Años con carne civil quién. Suelo cargo van cierta niños autoridades octubre el.</mensaje>
+        <mensaje autor="cliente" fecha="2025-02-27 15:48:30">Propio instituto fuego imposible. Arte estas madrid tales.</mensaje>
+        <mensaje autor="cliente" fecha="2026-01-09 01:10:54">Civil otras julio hombre eso único pequeño. Solo encuentra primer tiene enero ministerio.</mensaje>
+    </historial>
+</ticket>

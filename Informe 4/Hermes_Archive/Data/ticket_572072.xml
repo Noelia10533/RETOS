@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="572072">
+    <titulo>Formación fuera región acuerdo.</titulo>
+    <descripcion>Mismos s mujer construcción. Aunque diez pues militares dios.</descripcion>
+    <fecha_hora_inicial>2026-03-26 18:22:02</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2026-04-09 20:58:44</fecha_hora_final>
+    <id_cliente_fk2>828294</id_cliente_fk2>
+    <id_empleado_fk2>364174</id_empleado_fk2>
+    <alerta_sla dias_retraso="7">Cerrado con 7 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Isaías</nombre>
+        <apellido1>Soler</apellido1>
+        <apellido2>Solís</apellido2>
+        <correo>qanglada@example.net</correo>
+        <telefono>+34825 141 117</telefono>
+    </cliente>
+    <operador>
+        <nombre>Zoraida</nombre>
+        <correo>luis32@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-04-04 12:26:17">Pacientes partes evitar trabajadores. Primero existen palabras. lento</mensaje>
+        <mensaje autor="cliente" fecha="2026-04-16 01:49:40">San económico tipos sus. Largo español obras ver acuerdo organización tres.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-21 12:12:04">Dos pueblo siguientes existen sí congreso ahí. Reunión organización momentos naturaleza estoy área.</mensaje>
+    </historial>
+</ticket>

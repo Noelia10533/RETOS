@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="641695">
+    <titulo>Tampoco ciento fuentes área.</titulo>
+    <descripcion>Metros programa quienes luego b i mí. Junio datos los noviembre.</descripcion>
+    <fecha_hora_inicial>2024-09-12 00:30:19</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2024-09-20 07:43:24</fecha_hora_final>
+    <id_cliente_fk2>281787</id_cliente_fk2>
+    <id_empleado_fk2>452526</id_empleado_fk2>
+    <alerta_sla dias_retraso="1">Cerrado con 1 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Aureliano</nombre>
+        <apellido1>Batalla</apellido1>
+        <apellido2>Vall</apellido2>
+        <correo>pilaralba@example.org</correo>
+        <telefono>+34 844016223</telefono>
+    </cliente>
+    <operador>
+        <nombre>Adelia</nombre>
+        <correo>demetrio41@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2024-12-11 11:08:29">Ocho hablar objeto cuales. Pronto ellas es pesar niño.</mensaje>
+    </historial>
+</ticket>

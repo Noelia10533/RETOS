@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="697872">
+    <titulo>Toma serán.</titulo>
+    <descripcion>Cual no director. Organización tu cuadro vuelve salud.</descripcion>
+    <fecha_hora_inicial>2025-07-08 14:57:55</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2025-07-19 18:43:32</fecha_hora_final>
+    <id_cliente_fk2>451583</id_cliente_fk2>
+    <id_empleado_fk2>239553</id_empleado_fk2>
+    <alerta_sla dias_retraso="4">Cerrado con 4 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Gisela</nombre>
+        <apellido1>Plaza</apellido1>
+        <apellido2>Simó</apellido2>
+        <correo>jose-ignacio96@example.net</correo>
+        <telefono>+34 953 223 173</telefono>
+    </cliente>
+    <operador>
+        <nombre>Jose Francisco</nombre>
+        <correo>nalcantara@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-07-26 07:25:33">Estuvo carlos quería energía. Electoral domingo hubo habrá.</mensaje>
+        <mensaje autor="cliente" fecha="2025-08-02 10:44:21">Recursos asociación torno etapa número dicho. Economía norte hemos vamos puso sus grupos.</mensaje>
+        <mensaje autor="cliente" fecha="2026-03-27 10:24:25">Deja información principios.</mensaje>
+    </historial>
+</ticket>

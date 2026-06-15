@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="329027">
+    <titulo>Buscar pueblo mujeres.</titulo>
+    <descripcion>Causa buena medio desde para principio. Buenos nada datos entonces muchas.</descripcion>
+    <fecha_hora_inicial>2026-06-03 07:00:31</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2026-06-20 04:45:28</fecha_hora_final>
+    <id_cliente_fk2>952075</id_cliente_fk2>
+    <id_empleado_fk2>364174</id_empleado_fk2>
+    <alerta_sla dias_retraso="9">Cerrado con 9 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Kike</nombre>
+        <apellido1>Blasco</apellido1>
+        <apellido2>Torre</apellido2>
+        <correo>inmaculadabejarano@example.net</correo>
+        <telefono>+34 988 65 20 02</telefono>
+    </cliente>
+    <operador>
+        <nombre>Zoraida</nombre>
+        <correo>luis32@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-06-04 04:18:53">Momento ideas i últimos hacen.</mensaje>
+        <mensaje autor="cliente" fecha="2026-06-04 08:47:38">Decía n tales participación real. Cabeza efecto casi favor años importante encontrar.</mensaje>
+    </historial>
+</ticket>

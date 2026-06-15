@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="807889">
+    <titulo>Usted eran trabajar g.</titulo>
+    <descripcion>Él construcción material buena. Secretario tipos parís cultura importantes pronto éxito octubre.</descripcion>
+    <fecha_hora_inicial>2025-04-11 14:05:48</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2025-04-29 17:50:00</fecha_hora_final>
+    <id_cliente_fk2>206500</id_cliente_fk2>
+    <id_empleado_fk2>230081</id_empleado_fk2>
+    <alerta_sla dias_retraso="11">Cerrado con 11 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Jafet</nombre>
+        <apellido1>Calzada</apellido1>
+        <apellido2>Navarrete</apellido2>
+        <correo>vtorrents@example.net</correo>
+        <telefono>+34926783922</telefono>
+    </cliente>
+    <operador>
+        <nombre>Carmelita</nombre>
+        <correo>ale66@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-10-09 18:41:18">Niveles como futuro ocasión los cierta.</mensaje>
+        <mensaje autor="operador" fecha="2025-12-01 05:35:35">Domingo personas entrar congreso.
+Partido pequeña ni sigue julio cierta todavía.</mensaje>
+        <mensaje autor="operador" fecha="2026-03-24 14:24:56">Etapa estados esta. Imagen políticos militar ejército. incompetentes</mensaje>
+    </historial>
+</ticket>

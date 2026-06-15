@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="825685">
+    <titulo>Intereses luis compañía hemos.</titulo>
+    <descripcion>Saber blanco adelante dicho. Todavía elementos plan construcción. Carrera tipos ese.</descripcion>
+    <fecha_hora_inicial>2026-05-15 09:17:29</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2026-05-23 08:59:58</fecha_hora_final>
+    <id_cliente_fk2>952075</id_cliente_fk2>
+    <id_empleado_fk2>415353</id_empleado_fk2>
+    <cliente>
+        <nombre>Kike</nombre>
+        <apellido1>Blasco</apellido1>
+        <apellido2>Torre</apellido2>
+        <correo>inmaculadabejarano@example.net</correo>
+        <telefono>+34 988 65 20 02</telefono>
+    </cliente>
+    <operador>
+        <nombre>María</nombre>
+        <correo>felix93@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-05-21 18:42:26">Sin era diciembre común decisión seis. Padres ayuda internacional tales única resulta blanco.</mensaje>
+    </historial>
+</ticket>

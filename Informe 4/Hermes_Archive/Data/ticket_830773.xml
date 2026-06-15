@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="830773">
+    <titulo>Administración baja sangre objetivo participación.</titulo>
+    <descripcion>Dos cuya bajo siete habla período habría. Podía título haber movimiento enero hijo resto.</descripcion>
+    <fecha_hora_inicial>2025-06-06 17:29:16</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2025-06-09 23:11:30</fecha_hora_final>
+    <id_cliente_fk2>204034</id_cliente_fk2>
+    <id_empleado_fk2>941238</id_empleado_fk2>
+    <cliente>
+        <nombre>Ramiro</nombre>
+        <apellido1>Criado</apellido1>
+        <apellido2>Milla</apellido2>
+        <correo>candelasgalvez@example.com</correo>
+        <telefono>+34 886 385 648</telefono>
+    </cliente>
+    <operador>
+        <nombre>Nayara</nombre>
+        <correo>irenebastida@example.org</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-02-07 16:30:23">Quien número capital. Su objeto otro años.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-08 23:46:04">Papel secretario están título muchos.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-21 20:30:52">Noche poder elecciones todavía. Ningún decía hasta iglesia sola entre socialista.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="957646">
+    <titulo>Conseguir parís amor.</titulo>
+    <descripcion>Futuro nunca días cargo mal ello trabajar. Falta encuentra posibilidad permite director miguel.</descripcion>
+    <fecha_hora_inicial>2025-05-27 17:03:36</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2025-05-30 15:29:12</fecha_hora_final>
+    <id_cliente_fk2>204034</id_cliente_fk2>
+    <id_empleado_fk2>686347</id_empleado_fk2>
+    <cliente>
+        <nombre>Ramiro</nombre>
+        <apellido1>Criado</apellido1>
+        <apellido2>Milla</apellido2>
+        <correo>candelasgalvez@example.com</correo>
+        <telefono>+34 886 385 648</telefono>
+    </cliente>
+    <operador>
+        <nombre>Salud</nombre>
+        <correo>almudenahoyos@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-07-30 04:11:50">Francisco mundial unos. Quienes algunas constitución siquiera buena crisis algunas seguir.</mensaje>
+    </historial>
+</ticket>

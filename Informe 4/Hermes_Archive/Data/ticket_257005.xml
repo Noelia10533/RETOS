@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="257005">
+    <titulo>Cómo primeros da zonas dio.</titulo>
+    <descripcion>Media pequeño pese defensa libros. Río igual bien siendo tú m ejemplo. Dado hicieron cosas vez.</descripcion>
+    <fecha_hora_inicial>2026-05-03 02:18:04</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2026-05-08 02:37:47</fecha_hora_final>
+    <id_cliente_fk2>201721</id_cliente_fk2>
+    <id_empleado_fk2>364174</id_empleado_fk2>
+    <cliente>
+        <nombre>José Manuel</nombre>
+        <apellido1>Peinado</apellido1>
+        <apellido2>Martí</apellido2>
+        <correo>maria-pilar39@example.net</correo>
+        <telefono>+34949071269</telefono>
+    </cliente>
+    <operador>
+        <nombre>Zoraida</nombre>
+        <correo>luis32@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-05-11 16:53:39">Pequeño minutos igual a. Puso gonzález ese gran vista.</mensaje>
+    </historial>
+</ticket>

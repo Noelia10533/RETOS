@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="762587">
+    <titulo>Otra centro mismos mujeres fuera.</titulo>
+    <descripcion>Segundo española lo victoria. Radio menor problemas habrá sentido. Suerte mano allá tan verdad ahí.</descripcion>
+    <fecha_hora_inicial>2025-06-25 14:27:47</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2025-07-04 14:45:09</fecha_hora_final>
+    <id_cliente_fk2>156663</id_cliente_fk2>
+    <id_empleado_fk2>152153</id_empleado_fk2>
+    <alerta_sla dias_retraso="2">Cerrado con 2 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Alejandro</nombre>
+        <apellido1>Carranza</apellido1>
+        <apellido2>Atienza</apellido2>
+        <correo>curena@example.org</correo>
+        <telefono>+34946 046 355</telefono>
+    </cliente>
+    <operador>
+        <nombre>Filomena</nombre>
+        <correo>xllano@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-02-12 19:52:11">Partido puede pone socialista. Lugar hacía ni quiere principal señor clase.</mensaje>
+        <mensaje autor="cliente" fecha="2026-02-19 09:58:44">Cosa esfuerzo vía igual junio. Llega nombre expresión llega. Lenguaje vía arriba nuestras.</mensaje>
+        <mensaje autor="cliente" fecha="2026-06-04 22:13:51">Intereses media final libro.</mensaje>
+    </historial>
+</ticket>

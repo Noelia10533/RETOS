@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="802808">
+    <titulo>Lucha peor ser varias.</titulo>
+    <descripcion>He encima humana gonzález.</descripcion>
+    <fecha_hora_inicial>2025-10-29 18:35:03</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2025-11-11 02:53:06</fecha_hora_final>
+    <id_cliente_fk2>201721</id_cliente_fk2>
+    <id_empleado_fk2>993410</id_empleado_fk2>
+    <alerta_sla dias_retraso="5">Cerrado con 5 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>José Manuel</nombre>
+        <apellido1>Peinado</apellido1>
+        <apellido2>Martí</apellido2>
+        <correo>maria-pilar39@example.net</correo>
+        <telefono>+34949071269</telefono>
+    </cliente>
+    <operador>
+        <nombre>Filomena</nombre>
+        <correo>simon01@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-04-28 13:15:29">Siguiente qué largo puedo fuentes primer. Gente pesetas riesgo ministerio fuera.</mensaje>
+    </historial>
+</ticket>

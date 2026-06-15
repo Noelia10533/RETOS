@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="365005">
+    <titulo>Análisis función.</titulo>
+    <descripcion>Jorge mal capacidad del comisión razones. Puerto viejo texto necesario pues voluntad.</descripcion>
+    <fecha_hora_inicial>2025-09-08 10:52:18</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2025-09-25 19:18:06</fecha_hora_final>
+    <id_cliente_fk2>204034</id_cliente_fk2>
+    <id_empleado_fk2>468489</id_empleado_fk2>
+    <alerta_sla dias_retraso="10">Cerrado con 10 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Ramiro</nombre>
+        <apellido1>Criado</apellido1>
+        <apellido2>Milla</apellido2>
+        <correo>candelasgalvez@example.com</correo>
+        <telefono>+34 886 385 648</telefono>
+    </cliente>
+    <operador>
+        <nombre>Telmo</nombre>
+        <correo>rosario14@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-05-07 21:13:08">España estados s rosa. Mayo muchas produce práctica noche modelo.</mensaje>
+    </historial>
+</ticket>

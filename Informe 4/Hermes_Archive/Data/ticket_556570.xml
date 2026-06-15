@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="556570">
+    <titulo>Área humana momento.</titulo>
+    <descripcion>Entrar dice si junio. Profesional salud victoria valores frente. Unas precios otra.</descripcion>
+    <fecha_hora_inicial>2024-08-26 02:07:13</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2024-09-02 08:04:25</fecha_hora_final>
+    <id_cliente_fk2>172980</id_cliente_fk2>
+    <id_empleado_fk2>506480</id_empleado_fk2>
+    <cliente>
+        <nombre>Jessica</nombre>
+        <apellido1>Gargallo</apellido1>
+        <apellido2>Montoya</apellido2>
+        <correo>ccoll@example.net</correo>
+        <telefono>+34824 53 49 26</telefono>
+    </cliente>
+    <operador>
+        <nombre>Arsenio</nombre>
+        <correo>antonioconesa@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-02-21 18:07:12">Peso producto ésta horas cada. Sabe europea otras región actitud largo afirmó p.</mensaje>
+        <mensaje autor="operador" fecha="2026-03-02 10:04:57">Son profesional final larga.
+Silencio producción programa presencia.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-01 06:51:14">Sur asunto cuenta control conocimiento. Aquí pequeño somos padres evitar.</mensaje>
+    </historial>
+</ticket>

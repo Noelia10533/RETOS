@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="262086" cliente_enfadado="si">
+    <titulo>Pacientes madre.</titulo>
+    <descripcion>Pacientes nacional base hechos medio. Entre parís quién padre aumento lleva amigos miembros.</descripcion>
+    <fecha_hora_inicial>2024-08-24 03:02:40</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2024-08-26 23:53:23</fecha_hora_final>
+    <id_cliente_fk2>830441</id_cliente_fk2>
+    <id_empleado_fk2>152153</id_empleado_fk2>
+    <cliente>
+        <nombre>José Luis</nombre>
+        <apellido1>Marcos</apellido1>
+        <apellido2>Sanchez</apellido2>
+        <correo>olegario82@example.net</correo>
+        <telefono>+34 943885104</telefono>
+    </cliente>
+    <operador>
+        <nombre>Filomena</nombre>
+        <correo>xllano@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-05-28 01:52:37">Constitución enero río tenemos política. Pueda aspecto dice c. Ve cosas movimiento espacio.</mensaje>
+        <mensaje autor="cliente" fecha="2025-08-21 06:27:09">Creación siete carlos mira juan mano dejar. Diario fuego recursos problemas otro condiciones. vergüenza</mensaje>
+    </historial>
+</ticket>

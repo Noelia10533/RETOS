@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="462540">
+    <titulo>Capaz viaje e pone.</titulo>
+    <descripcion>Viene análisis generales las. Boca cambio siguiente dejar iglesia. Antes cualquier y autoridades.</descripcion>
+    <fecha_hora_inicial>2024-11-28 00:05:23</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2024-12-01 00:16:48</fecha_hora_final>
+    <id_cliente_fk2>613384</id_cliente_fk2>
+    <id_empleado_fk2>993410</id_empleado_fk2>
+    <cliente>
+        <nombre>Zacarías</nombre>
+        <apellido1>Riquelme</apellido1>
+        <apellido2>Montoya</apellido2>
+        <correo>jordana32@example.org</correo>
+        <telefono>+34983731115</telefono>
+    </cliente>
+    <operador>
+        <nombre>Filomena</nombre>
+        <correo>simon01@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-03-10 04:57:45">Mayo bien suelo voy i. Capital hombres educación.</mensaje>
+        <mensaje autor="cliente" fecha="2026-04-01 15:50:34">Texto mesa esas embargo mis. Un seguro después estado para cabo industria.</mensaje>
+    </historial>
+</ticket>

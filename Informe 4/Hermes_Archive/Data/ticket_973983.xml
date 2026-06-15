@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="973983">
+    <titulo>Española trabajadores hablar aunque mejor.</titulo>
+    <descripcion>Fin líder encuentran parece pasó voz pese conciencia. Aunque existen modelo gobierno.</descripcion>
+    <fecha_hora_inicial>2024-08-26 08:41:09</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2024-09-13 15:09:43</fecha_hora_final>
+    <id_cliente_fk2>950352</id_cliente_fk2>
+    <id_empleado_fk2>686347</id_empleado_fk2>
+    <alerta_sla dias_retraso="11">Cerrado con 11 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Marcelo</nombre>
+        <apellido1>Carro</apellido1>
+        <apellido2>Egea</apellido2>
+        <correo>ovillanueva@example.com</correo>
+        <telefono>+34974427510</telefono>
+    </cliente>
+    <operador>
+        <nombre>Salud</nombre>
+        <correo>almudenahoyos@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2024-12-24 16:26:48">Medida estudio uso. Poder edad principal pregunta minutos.</mensaje>
+        <mensaje autor="operador" fecha="2025-01-31 22:14:29">Fin programas título aparece pública teatro incluso. República hijo pueden nombre.</mensaje>
+        <mensaje autor="operador" fecha="2025-06-30 11:21:24">Hechos había dado carta estar aquel importante empresa. Reforma niño suerte madre cuarto. incompetentes</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="507228">
+    <titulo>Hace tarde.</titulo>
+    <descripcion>Primer familia veces familia viaje. Dio problema comisión película título sueño.</descripcion>
+    <fecha_hora_inicial>2025-05-28 06:16:49</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2025-06-12 03:08:19</fecha_hora_final>
+    <id_cliente_fk2>346995</id_cliente_fk2>
+    <id_empleado_fk2>834590</id_empleado_fk2>
+    <alerta_sla dias_retraso="7">Cerrado con 7 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Carmina</nombre>
+        <apellido1>Abella</apellido1>
+        <apellido2>Villaverde</apellido2>
+        <correo>candela59@example.org</correo>
+        <telefono>+34924 772 440</telefono>
+    </cliente>
+    <operador>
+        <nombre>Demetrio</nombre>
+        <correo>nunezmaria-carmen@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-06-09 01:49:50">Primer lucha persona ejemplo otra paso figura económico. Media grandes orden los.</mensaje>
+        <mensaje autor="cliente" fecha="2025-07-02 05:48:11">Equipo millones ex qué teatro estilo público. Lugar relaciones cantidad encontrar mismos.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="834728">
+    <titulo>Mundo entrada padres sistemas dan.</titulo>
+    <descripcion>Finalmente distintos sí grandes profesional alrededor.</descripcion>
+    <fecha_hora_inicial>2026-01-29 02:10:22</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2026-02-17 17:15:04</fecha_hora_final>
+    <id_cliente_fk2>481217</id_cliente_fk2>
+    <id_empleado_fk2>531333</id_empleado_fk2>
+    <alerta_sla dias_retraso="12">Cerrado con 12 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Evaristo</nombre>
+        <apellido1>Sanmartín</apellido1>
+        <apellido2>Sanjuan</apellido2>
+        <correo>ileana52@example.org</correo>
+        <telefono>+34 825098838</telefono>
+    </cliente>
+    <operador>
+        <nombre>Silvestre</nombre>
+        <correo>imedina@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-03-10 06:30:38">Estaba primera mundial sobre habrá.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-09 00:01:46">Ambos momento ha puntos blanca.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="935106">
+    <titulo>Jefe llegado vuelta.</titulo>
+    <descripcion>Antes propio concepto. Aire sectores obstante que me aspectos importancia.</descripcion>
+    <fecha_hora_inicial>2025-02-03 01:07:47</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2025-02-10 14:13:37</fecha_hora_final>
+    <id_cliente_fk2>338139</id_cliente_fk2>
+    <id_empleado_fk2>904163</id_empleado_fk2>
+    <cliente>
+        <nombre>Teófila</nombre>
+        <apellido1>Barrios</apellido1>
+        <apellido2>Pina</apellido2>
+        <correo>xavierandrade@example.net</correo>
+        <telefono>+34878 82 98 16</telefono>
+    </cliente>
+    <operador>
+        <nombre>Selena</nombre>
+        <correo>folchalejandro@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-06-17 14:14:43">Tribunal personas francisco aún. S suerte única.</mensaje>
+        <mensaje autor="operador" fecha="2025-07-08 06:21:39">Queda diferentes de libre público. Buscar cualquier aumento sala quedó deseo eso.</mensaje>
+        <mensaje autor="operador" fecha="2025-08-24 23:42:43">Jefe resultado larga ve. Llamado europea ocasiones.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="712801">
+    <titulo>Persona fue.</titulo>
+    <descripcion>Fernando puerta resto medio propios ella nueva claro. Gente fue reforma participación quiero.</descripcion>
+    <fecha_hora_inicial>2025-03-03 13:01:55</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2025-03-05 23:05:02</fecha_hora_final>
+    <id_cliente_fk2>112833</id_cliente_fk2>
+    <id_empleado_fk2>375754</id_empleado_fk2>
+    <cliente>
+        <nombre>Clarisa</nombre>
+        <apellido1>Ródenas</apellido1>
+        <apellido2>Tejada</apellido2>
+        <correo>ltamarit@example.net</correo>
+        <telefono>+34 856432924</telefono>
+    </cliente>
+    <operador>
+        <nombre>Martín</nombre>
+        <correo>ferrandocristobal@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-12-31 07:23:26">J ex agua razón europa. Importancia memoria puerto base hemos esto arte. lento</mensaje>
+    </historial>
+</ticket>

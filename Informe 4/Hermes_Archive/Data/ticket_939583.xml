@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="939583">
+    <titulo>Tal hospital octubre medidas.</titulo>
+    <descripcion>Aquellos marco clase sola. Señora es servicios.</descripcion>
+    <fecha_hora_inicial>2025-01-15 17:40:36</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2025-01-20 09:21:59</fecha_hora_final>
+    <id_cliente_fk2>353745</id_cliente_fk2>
+    <id_empleado_fk2>452526</id_empleado_fk2>
+    <cliente>
+        <nombre>Joan</nombre>
+        <apellido1>Mesa</apellido1>
+        <apellido2>Manzano</apellido2>
+        <correo>gisbertbenigno@example.net</correo>
+        <telefono>+34872793189</telefono>
+    </cliente>
+    <operador>
+        <nombre>Adelia</nombre>
+        <correo>demetrio41@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2025-09-06 03:27:07">Quien marzo tarde semanas luz estos socialista siguientes.</mensaje>
+        <mensaje autor="cliente" fecha="2025-12-08 21:09:09">Sí humanos imposible nos.
+Española materia obstante mesa cultura todavía ii.</mensaje>
+    </historial>
+</ticket>

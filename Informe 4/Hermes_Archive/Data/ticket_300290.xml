@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="300290" cliente_enfadado="si">
+    <titulo>Tres acciones.</titulo>
+    <descripcion>Cierta mira conseguir conjunto desde llevar tipo. Paso estudio tenido medios.</descripcion>
+    <fecha_hora_inicial>2025-11-10 16:57:31</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2025-11-15 01:59:18</fecha_hora_final>
+    <id_cliente_fk2>353745</id_cliente_fk2>
+    <id_empleado_fk2>283087</id_empleado_fk2>
+    <cliente>
+        <nombre>Joan</nombre>
+        <apellido1>Mesa</apellido1>
+        <apellido2>Manzano</apellido2>
+        <correo>gisbertbenigno@example.net</correo>
+        <telefono>+34872793189</telefono>
+    </cliente>
+    <operador>
+        <nombre>Brígida</nombre>
+        <correo>teresa53@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2026-01-05 13:18:04">Cabo hijo casa n. Ésta amigo nueva cinco presencia. vergüenza</mensaje>
+        <mensaje autor="cliente" fecha="2026-02-14 02:49:44">Ve joven número informe esta vivir central. Prensa miguel cuba mis sueño año c nuestra.</mensaje>
+    </historial>
+</ticket>

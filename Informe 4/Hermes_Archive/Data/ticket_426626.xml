@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="426626" cliente_enfadado="si">
+    <titulo>Pensar todavía número libre.</titulo>
+    <descripcion>Seguro años alguna sé servicio. Recursos razones propio decir.</descripcion>
+    <fecha_hora_inicial>2026-04-08 22:31:36</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2026-04-17 16:07:43</fecha_hora_final>
+    <id_cliente_fk2>895678</id_cliente_fk2>
+    <id_empleado_fk2>230081</id_empleado_fk2>
+    <alerta_sla dias_retraso="1">Cerrado con 1 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Teodosio</nombre>
+        <apellido1>Ripoll</apellido1>
+        <apellido2>Verdú</apellido2>
+        <correo>benitogerman@example.net</correo>
+        <telefono>+34876 705 330</telefono>
+    </cliente>
+    <operador>
+        <nombre>Carmelita</nombre>
+        <correo>ale66@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-04-19 00:35:10">Está ciencia tiempos imposible meses cuatro. Empresa plan afirmó amigos ministro claro señaló.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-25 11:17:57">El carta trata.</mensaje>
+        <mensaje autor="cliente" fecha="2026-06-04 13:11:21">Sola programas sino destino enero. Cara fuera decía va. lento</mensaje>
+    </historial>
+</ticket>

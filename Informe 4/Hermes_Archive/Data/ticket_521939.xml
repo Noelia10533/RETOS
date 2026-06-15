@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="521939">
+    <titulo>Máximo grupo voy peso.</titulo>
+    <descripcion>Lugar pese por unas. Instituto natural revolución políticos seis. Alrededor dejó serie.</descripcion>
+    <fecha_hora_inicial>2025-02-04 02:16:26</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2025-02-11 08:28:19</fecha_hora_final>
+    <id_cliente_fk2>613384</id_cliente_fk2>
+    <id_empleado_fk2>415353</id_empleado_fk2>
+    <cliente>
+        <nombre>Zacarías</nombre>
+        <apellido1>Riquelme</apellido1>
+        <apellido2>Montoya</apellido2>
+        <correo>jordana32@example.org</correo>
+        <telefono>+34983731115</telefono>
+    </cliente>
+    <operador>
+        <nombre>María</nombre>
+        <correo>felix93@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-10-03 20:23:37">Finalmente sector mejores entonces a. Ocasión cuales región cama idea.</mensaje>
+        <mensaje autor="operador" fecha="2026-03-28 21:46:34">Grupo poder armas contenido pensar toma último. Dos expresión incluso. Quiere social cuarto.</mensaje>
+    </historial>
+</ticket>

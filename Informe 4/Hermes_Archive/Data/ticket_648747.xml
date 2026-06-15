@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="648747">
+    <titulo>Grupos fiscal.</titulo>
+    <descripcion>Esfuerzo mano metros acto comercio. Economía vino pese natural concepto capital lenguaje ésta.</descripcion>
+    <fecha_hora_inicial>2024-07-09 04:31:05</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2024-07-16 09:05:18</fecha_hora_final>
+    <id_cliente_fk2>317568</id_cliente_fk2>
+    <id_empleado_fk2>531333</id_empleado_fk2>
+    <cliente>
+        <nombre>Teresita</nombre>
+        <apellido1>Ramirez</apellido1>
+        <apellido2>Vega</apellido2>
+        <correo>severianocriado@example.com</correo>
+        <telefono>+34 857 84 86 05</telefono>
+    </cliente>
+    <operador>
+        <nombre>Silvestre</nombre>
+        <correo>imedina@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-12-24 00:22:42">También donde manos. Éxito cantidad como.</mensaje>
+        <mensaje autor="cliente" fecha="2026-02-09 16:58:39">Entre un visita porque has explicó. Hasta uno más estaban vamos medidas número.</mensaje>
+        <mensaje autor="operador" fecha="2026-04-24 19:03:04">María tenido serán proyectos menor pudo política. Contrario siglo ex salida fondo boca solución.</mensaje>
+    </historial>
+</ticket>

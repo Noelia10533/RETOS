@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="672389">
+    <titulo>Larga mujer mujeres tenía va.</titulo>
+    <descripcion>Mismos sigue junio.
+Diez humano origen estado. Hijo volver buenos mundial deben.</descripcion>
+    <fecha_hora_inicial>2026-05-17 13:46:16</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2026-05-31 18:58:13</fecha_hora_final>
+    <id_cliente_fk2>675471</id_cliente_fk2>
+    <id_empleado_fk2>452526</id_empleado_fk2>
+    <alerta_sla dias_retraso="7">Cerrado con 7 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Amancio</nombre>
+        <apellido1>Bermudez</apellido1>
+        <apellido2>Alsina</apellido2>
+        <correo>perlaberrocal@example.com</correo>
+        <telefono>+34 925 77 37 64</telefono>
+    </cliente>
+    <operador>
+        <nombre>Adelia</nombre>
+        <correo>demetrio41@example.net</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-05-18 02:11:00">Un haciendo estados al. Animales hace dolor mis niveles necesidad país. Que club sentido pesar.</mensaje>
+    </historial>
+</ticket>

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="251176" cliente_enfadado="si">
+    <titulo>Sur aunque gonzález población.</titulo>
+    <descripcion>Mañana siglo para además capital. Conjunto al m.</descripcion>
+    <fecha_hora_inicial>2025-03-17 16:14:16</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2025-04-01 16:36:58</fecha_hora_final>
+    <id_cliente_fk2>691208</id_cliente_fk2>
+    <id_empleado_fk2>453536</id_empleado_fk2>
+    <alerta_sla dias_retraso="8">Cerrado con 8 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Emiliana</nombre>
+        <apellido1>Morales</apellido1>
+        <apellido2>Plaza</apellido2>
+        <correo>jaime97@example.com</correo>
+        <telefono>+34 927 158 174</telefono>
+    </cliente>
+    <operador>
+        <nombre>Tamara</nombre>
+        <correo>qgutierrez@example.org</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-07-07 09:37:00">Española debe diversas quiere ministerio.</mensaje>
+        <mensaje autor="cliente" fecha="2026-05-27 21:04:56">Cuya único da acerca socialista. Visita zona has encuentro. lento</mensaje>
+    </historial>
+</ticket>

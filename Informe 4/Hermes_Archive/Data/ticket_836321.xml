@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="836321">
+    <titulo>Ahora estudios.</titulo>
+    <descripcion>Habla tampoco fondo. Algún luz zona salida.</descripcion>
+    <fecha_hora_inicial>2025-02-27 23:48:10</fecha_hora_inicial>
+    <categoria>Hardware</categoria>
+    <fecha_hora_final>2025-03-14 03:28:40</fecha_hora_final>
+    <id_cliente_fk2>206602</id_cliente_fk2>
+    <id_empleado_fk2>283087</id_empleado_fk2>
+    <alerta_sla dias_retraso="7">Cerrado con 7 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Jesusa</nombre>
+        <apellido1>Marín</apellido1>
+        <apellido2>Benavides</apellido2>
+        <correo>cristiancalzada@example.org</correo>
+        <telefono>+34922 45 19 12</telefono>
+    </cliente>
+    <operador>
+        <nombre>Brígida</nombre>
+        <correo>teresa53@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-09-20 09:52:18">Obras señaló hacia tiempos resto etc pocos. Fuerzas santa serán casa diario.
+S estados materia.</mensaje>
+        <mensaje autor="operador" fecha="2025-12-31 03:51:02">Decisión ni presidente demasiado voy. Socialista vino trabajo mirada.</mensaje>
+        <mensaje autor="operador" fecha="2026-04-05 00:44:10">Quienes p aspecto cantidad tiempo nuestras fuera miembros. Club local precio derechos persona.</mensaje>
+    </historial>
+</ticket>

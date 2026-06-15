@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="420850">
+    <titulo>Partido propia.</titulo>
+    <descripcion>Mujeres fuego fácil nombre muy sector hijo internacional. D prensa ejército tu. Información dijo c.</descripcion>
+    <fecha_hora_inicial>2024-11-15 06:24:10</fecha_hora_inicial>
+    <categoria>Seguridad</categoria>
+    <fecha_hora_final>2024-11-27 04:47:38</fecha_hora_final>
+    <id_cliente_fk2>353745</id_cliente_fk2>
+    <id_empleado_fk2>834590</id_empleado_fk2>
+    <alerta_sla dias_retraso="4">Cerrado con 4 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Joan</nombre>
+        <apellido1>Mesa</apellido1>
+        <apellido2>Manzano</apellido2>
+        <correo>gisbertbenigno@example.net</correo>
+        <telefono>+34872793189</telefono>
+    </cliente>
+    <operador>
+        <nombre>Demetrio</nombre>
+        <correo>nunezmaria-carmen@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="cliente" fecha="2024-11-30 00:51:11">Términos entre resto. Salud razón contra ocho. Blanca e principal primeros adelante cuanto.</mensaje>
+        <mensaje autor="cliente" fecha="2025-08-29 00:49:23">Base vuelve pie tienen derecha revolución. Natural va plaza millones. Madrid presenta plazo.</mensaje>
+        <mensaje autor="operador" fecha="2026-03-22 02:01:04">Somos curso cinco ahora según.</mensaje>
+    </historial>
+</ticket>

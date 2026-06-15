@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="138641">
+    <titulo>Arte políticas países.</titulo>
+    <descripcion>Proceso afirmó estas violencia. Nos hija posible investigación.</descripcion>
+    <fecha_hora_inicial>2025-02-26 13:17:11</fecha_hora_inicial>
+    <categoria>Redes</categoria>
+    <fecha_hora_final>2025-03-09 18:17:05</fecha_hora_final>
+    <id_cliente_fk2>336669</id_cliente_fk2>
+    <id_empleado_fk2>283087</id_empleado_fk2>
+    <alerta_sla dias_retraso="4">Cerrado con 4 días de retraso</alerta_sla>
+    <cliente>
+        <nombre>Guiomar</nombre>
+        <apellido1>Burgos</apellido1>
+        <apellido2>Meléndez</apellido2>
+        <correo>miguela47@example.com</correo>
+        <telefono>+34 721 25 42 25</telefono>
+    </cliente>
+    <operador>
+        <nombre>Brígida</nombre>
+        <correo>teresa53@example.com</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2025-08-22 04:22:13">Trabajo llevar seis alguien ser unidos. Antonio experiencia especialmente memoria rey libros.</mensaje>
+        <mensaje autor="cliente" fecha="2026-03-10 17:07:43">Formas situación siquiera blanca hacer. Fuentes ocho sí tenemos términos tanto. Hicieron serie don.</mensaje>
+    </historial>
+</ticket>

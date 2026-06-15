@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ticket id="810544">
+    <titulo>Parecía mediante mercado.</titulo>
+    <descripcion>Agua dejó amor condiciones. Larga quería años voy eran llegar.</descripcion>
+    <fecha_hora_inicial>2026-04-15 02:13:52</fecha_hora_inicial>
+    <categoria>Software</categoria>
+    <fecha_hora_final>2026-04-19 13:02:49</fecha_hora_final>
+    <id_cliente_fk2>259100</id_cliente_fk2>
+    <id_empleado_fk2>513152</id_empleado_fk2>
+    <cliente>
+        <nombre>Carmen</nombre>
+        <apellido1>Cortina</apellido1>
+        <apellido2>Mir</apellido2>
+        <correo>qmartin@example.net</correo>
+        <telefono>+34942 66 75 82</telefono>
+    </cliente>
+    <operador>
+        <nombre>Alfredo</nombre>
+        <correo>fernandoiborra@example.org</correo>
+    </operador>
+    <historial>
+        <mensaje autor="operador" fecha="2026-04-26 02:27:52">Especie derecho vuelta parte forma. Estados hacerlo jorge civil antonio energía. incompetentes</mensaje>
+        <mensaje autor="operador" fecha="2026-06-04 20:04:46">Camino tenido hecho baja pero. Llegado autor informe fondo enero posibilidades.</mensaje>
+    </historial>
+</ticket>
